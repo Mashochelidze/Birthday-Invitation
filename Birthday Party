@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariam / 30 — Invitation</title>
+    <style>
+        /* Vogue & Dior Inspired Minimalist Premium Aesthetic */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@200;300;400&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0d1311; /* მდიდრული მუქი ზურმუხტისფერი / შავი ტონი */
+            color: #f5f2eb; /* თბილი თეთრი / Off-white ელეგანტური კითხვისთვის */
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* მთავარი კონტეინერი - ბარათის ეფექტი */
+        .invitation-card {
+            max-width: 600px;
+            width: 100%;
+            background-color: #0d1311;
+            border: 1px solid rgba(212, 175, 55, 0.25); /* თხელი დახვეწილი ოქროსფერი ჩარჩო */
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        /* დეკორატიული თხელი შიდა ხაზები */
+        .invitation-card::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            bottom: 15px;
+            left: 15px;
+            right: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            pointer-events: none;
+        }
+
+        .brand-header {
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            letter-spacing: 6px;
+            color: #d4af37; /* მატე ოქროსფერი */
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        .main-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            line-height: 1.2;
+            color: #ffffff;
+            margin-bottom: 25px;
+        }
+
+        .serif-italic {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        .intro-text {
+            font-size: 13px;
+            font-weight: 300;
+            line-height: 2;
+            color: #cccccc;
+            max-width: 480px;
+            margin: 0 auto 35px auto;
+            letter-spacing: 0.5px;
+        }
+
+        .gold-divider {
+            width: 50px;
+            height: 1px;
+            background-color: #d4af37;
+            margin: 0 auto 35px auto;
+            opacity: 0.6;
+        }
+
+        /* დეტალების სექცია */
+        .details-section {
+            margin-bottom: 40px;
+        }
+
+        .detail-item {
+            margin-bottom: 15px;
+        }
+
+        .detail-label {
+            font-family: 'Cinzel', serif;
+            font-size: 10px;
+            letter-spacing: 3px;
+            color: #d4af37;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .detail-value {
+            font-size: 15px;
+            font-weight: 300;
+            color: #ffffff;
+        }
+
+        /* Live Countdown სტილი */
+        .countdown-container {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            padding: 20px;
+            margin: 40px 0;
+        }
+
+        .countdown-title {
+            font-family: 'Cinzel', serif;
+            font-size: 9px;
+            letter-spacing: 4px;
+            color: #8c92ac;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .time-block {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .time-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: #ffffff;
+        }
+
+        .time-label {
+            font-size: 9px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #d4af37;
+            margin-top: 4px;
+        }
+
+        /* პროგრამის სია (მენიუს სტილში) */
+        .program-box {
+            margin-bottom: 40px;
+        }
+
+        .program-items {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #b3b3b3;
+            line-height: 2.5;
+        }
+
+        /* ღილაკები */
+        .rsvp-section {
+            margin-top: 35px;
+        }
+
+        .rsvp-text {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 14px;
+            color: #e6e6e6;
+            margin-bottom: 25px;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 10px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 14px 28px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn-gold {
+            background-color: #d4af37;
+            color: #0d1311;
+        }
+
+        .btn-gold:hover {
+            background-color: #ffffff;
+            color: #0d1311;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+        }
+
+        .btn-outline:hover {
+            border-color: #d4af37;
+            color: #d4af37;
+        }
+
+        .map-link {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #d4af37;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+            padding-bottom: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .map-link:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitation-card">
+        <div class="brand-header">Cheers to 30 Incredible Years</div>
+        
+        <h1 class="main-title">MARIAM</h1>
+        
+        <div class="intro-text">
+            წინ კიდევ უფრო საინტერესო ახალი ეტაპია — ბევრი სიყვარულით, საუკეთესო დღეებით, დაუვიწყარი მოგონებებითა და ბედნიერებით სავსე. სიხარულით გეპატიჟები ჩემს 30 წლის იუბილეზე. მოდი, ერთად შევქმნათ კიდევ ერთი საუკეთესო მოგონება.
+        </div>
+
+        <div class="gold-divider"></div>
+
+        <div class="details-section">
+            <div class="detail-item">
+                <div class="detail-label">როდის</div>
+                <div class="detail-value">შაბათი, 4 ივლისი / 18:00</div>
+            </div>
+            <div class="detail-item" style="margin-top: 25px;">
+                <div class="detail-label">სად</div>
+                <div class="detail-value">საგურამო • კოტორაანთკარი</div>
+            </div>
+        </div>
+
+        <div class="countdown-container">
+            <div class="countdown-title">წვეულებამდე დარჩენილია</div>
+            <div class="countdown" id="countdown">
+                <div class="time-block">
+                    <span class="time-number" id="days">00</span>
+                    <span class="time-label">დღე</span>
+                </div>
+                <div class="time-block">
+                    <span class="time-number" id="hours">00</span>
+                    <span class="time-label">სთ</span>
+                </div>
+                <div class="time-block">
+                    <span class="time-number" id="minutes">00</span>
+                    <span class="time-label">წთ</span>
+                </div>
+                <div class="time-block">
+                    <span class="time-number" id="seconds">00</span>
+                    <span class="time-label">წმ</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="program-box">
+            <div class="detail-label" style="margin-bottom: 15px;">პროგრამა</div>
+            <div class="program-items">
+                კოქტეილები &bull; გემრიელი ვახშამი &bull; ტორტი &bull; მუსიკა &bull; ცეკვა
+            </div>
+        </div>
+
+        <div class="rsvp-section">
+            <div class="rsvp-text">The greatest gift is your presence.</div>
+            
+            <div class="btn-group">
+                <a href="#" class="btn btn-gold">Yes, I'll be there</a>
+                <a href="#" class="btn btn-outline">Can't make it</a>
+            </div>
+
+            <div style="margin-top: 30px;">
+                <a href="https://maps.google.com" target="_blank" class="map-link">გახსენი ლოკაცია Google Maps-ზე</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        //თარიღი: 4 ივლისი
+        const targetDate = new Date("July 4, 2026 18:00:00").getTime();
+
+        const countdownInterval = setInterval(function() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+
+            if (difference < 0) {
+                clearInterval(countdownInterval);
+                document.getElementById("countdown").innerHTML = "<div class="time-label" style='font-size:14px;'>წვეულება დაიწყო!</div>";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
